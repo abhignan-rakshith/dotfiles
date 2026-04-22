@@ -1,0 +1,112 @@
+add_newline = true
+
+format = """
+[](fg:bg0)\
+$os\
+$username\
+[](fg:bg0 bg:orange)\
+$directory\
+[](fg:orange bg:aqua)\
+$git_branch\
+$git_status\
+[](fg:aqua bg:purple)\
+$c\
+$rust\
+$golang\
+$nodejs\
+$python\
+[](fg:purple bg:yellow)\
+$time\
+[ ](fg:yellow)\
+$cmd_duration\
+$line_break$character"""
+
+palette = 'gruvbox_dark'
+
+[palettes.gruvbox_dark]
+bg0      = "#282828"
+bg1      = "#3c3836"
+bg2      = "#504945"
+fg0      = "#fbf1c7"
+fg1      = "#ebdbb2"
+red      = "#fb4934"
+green    = "#b8bb26"
+yellow   = "#fabd2f"
+blue     = "#83a598"
+purple   = "#d3869b"
+aqua     = "#8ec07c"
+orange   = "#fe8019"
+
+[os]
+disabled = false
+style = "bg:bg0 fg:fg1"
+
+[os.symbols]
+Macos = ""
+
+[username]
+show_always = true
+style_user = "bg:bg0 fg:fg1"
+style_root = "bg:bg0 fg:red"
+format = '[ $user ]($style)'
+
+[directory]
+style = "fg:bg0 bg:orange"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = ""
+style = "bg:aqua fg:bg0"
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = "bg:aqua fg:bg0"
+format = '[$all_status$ahead_behind ]($style)'
+
+[c]
+symbol = " "
+style = "bg:purple fg:bg0"
+format = '[ $symbol ($version) ]($style)'
+
+[rust]
+symbol = ""
+style = "bg:purple fg:bg0"
+format = '[ $symbol ($version) ]($style)'
+
+[golang]
+symbol = ""
+style = "bg:purple fg:bg0"
+format = '[ $symbol ($version) ]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:purple fg:bg0"
+format = '[ $symbol ($version) ]($style)'
+
+[python]
+symbol = ""
+style = "bg:purple fg:bg0"
+format = '[ $symbol ($version) ]($style)'
+
+[time]
+disabled = false
+time_format = "%I:%M %p"
+style = "bg:yellow fg:bg0"
+format = '[   $time ]($style)'
+
+[cmd_duration]
+min_time = 2_000
+style = "fg:red"
+format = ' took [$duration]($style)'
+
+[character]
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+
+[battery]
+disabled = true
+
+[package]
+disabled = true

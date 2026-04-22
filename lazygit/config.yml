@@ -1,0 +1,17 @@
+os:
+  edit: 'nvim {{filename}}'
+  editAtLine: 'nvim +{{line}} {{filename}}'
+
+gui:
+  theme:
+    activeBorderColor:
+      - '#fe8019'
+      - bold
+    inactiveBorderColor:
+      - '#928374'
+    selectedLineBgColor:
+      - '#3c3836'
+    optionsTextColor:
+      - '#83a598'
+    unstagedChangesColor:
+      - '#fb4934'
